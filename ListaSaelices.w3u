@@ -12,14 +12,6 @@
       "info": "",
       "stations": [
         {
-          "name": "1ª RFEF",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://af565d3fa5193d629eaf01b4fe080b734170d14e",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
           "name": "Hypermotion",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
@@ -28,32 +20,24 @@
           "userAgent": ""
         },
         {
-          "name": "Hypermotion 2",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://a794108ea5f110aa307ccf3cbb95140098153fef",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Real Madrid - Deportivo Alavés",
+          "name": "Real Sociedad - Sevilla",
           "info": "21:00",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Málaga - Athletic",
-          "info": "16:15",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
           "url": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Manchester United - Brentford",
-          "info": "16:00",
+          "name": "RC Celta - Villarreal CF",
+          "info": "18:30",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
+          "referer": "",
+          "userAgent": ""
+        },
+        {
+          "name": "PREMIER LEAGUE",
+          "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
           "url": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
           "referer": "",
