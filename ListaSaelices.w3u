@@ -12,34 +12,10 @@
       "info": "",
       "stations": [
         {
-          "name": "Hypermotion",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://135c420f704d717b8913b2a66b2722fd6b2c127c",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Real Sociedad - Sevilla",
+          "name": "Numancia - Athletic Club",
           "info": "21:00",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "RC Celta - Villarreal CF",
-          "info": "18:30",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "PREMIER LEAGUE",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+          "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
           "referer": "",
           "userAgent": ""
         }
