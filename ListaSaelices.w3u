@@ -18,6 +18,22 @@
           "url": "acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb",
           "referer": "",
           "userAgent": ""
+        },
+        {
+          "name": "Real Sociedad - Real Madrid",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9",
+          "referer": "",
+          "userAgent": ""
+        },
+        {
+          "name": "Liga",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
+          "referer": "",
+          "userAgent": ""
         }
       ]
     },
