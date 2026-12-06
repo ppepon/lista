@@ -74,6 +74,22 @@
           "url": "acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983",
           "referer": "",
           "userAgent": ""
+        },
+        {
+          "name": "La Liga EA Sports 2",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://8dceab4ee9766b51a0e8342ea90d9adf4243e0a8",
+          "referer": "",
+          "userAgent": ""
+        },
+        {
+          "name": "La Liga 2",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://aa94fc9b9e7b4ad082f191dc539c969418d56289",
+          "referer": "",
+          "userAgent": ""
         }
       ]
     },
