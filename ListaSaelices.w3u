@@ -50,6 +50,30 @@
           "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
           "referer": "",
           "userAgent": ""
+        },
+        {
+          "name": "LaLiga",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://64c8942cc3a7d51ca21ae219887336cd3c43f083",
+          "referer": "",
+          "userAgent": ""
+        },
+        {
+          "name": "M+ LaLiga",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://cb2d111a304bb5a1b9770e9f331148155045717d",
+          "referer": "",
+          "userAgent": ""
+        },
+        {
+          "name": "M+ LaLiga 1080p",
+          "info": "",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983",
+          "referer": "",
+          "userAgent": ""
         }
       ]
     },
