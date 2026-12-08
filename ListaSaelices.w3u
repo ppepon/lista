@@ -12,82 +12,42 @@
       "info": "",
       "stations": [
         {
-          "name": "1ª RFEF",
+          "name": "Barcelona - Manchester City",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://af565d3fa5193d629eaf01b4fe080b734170d14e",
+          "url": "acestream://66382069b0b1863428e2a107bbeb236241365e84",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Hypermotion",
+          "name": "Barcelona - Manchester City",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://135c420f704d717b8913b2a66b2722fd6b2c127c",
+          "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Hypermotion 2",
+          "name": "Barcelona - Manchester City",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://a794108ea5f110aa307ccf3cbb95140098153fef",
+          "url": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Liga 2",
-          "info": "",
+          "name": "Aston Villa - PSG",
+          "info": "21:00",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
+          "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Liga",
+          "name": "Multichampions",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "LaLiga",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://64c8942cc3a7d51ca21ae219887336cd3c43f083",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "M+ LaLiga",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://cb2d111a304bb5a1b9770e9f331148155045717d",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "M+ LaLiga 1080p",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "La Liga EA Sports 2",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://8dceab4ee9766b51a0e8342ea90d9adf4243e0a8",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "La Liga 2",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://aa94fc9b9e7b4ad082f191dc539c969418d56289",
+          "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
           "referer": "",
           "userAgent": ""
         }
