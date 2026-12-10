@@ -12,106 +12,18 @@
       "info": "",
       "stations": [
         {
-          "name": "Arsenal - Real Madrid",
-          "info": "21:00",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://66382069b0b1863428e2a107bbeb236241365e84",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal - Real Madrid",
-          "info": "21:00",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "PSV Eindhoven - At. Madrid",
-          "info": "21:00",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Betis - Como",
-          "info": "18:45",
+          "name": "Multi+Conference",
+          "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
           "url": "acestream://3499facaeb192725c6b5f13e2a1460b21658667e",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Betis - Como",
-          "info": "18:45",
+          "name": "Multi+Conference",
+          "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
           "url": "acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Multichampions",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Rayo Vallecano - Athletic Club",
-          "info": "20:00",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://e26e32779e026f1c51353b8fca92860765cf8e3c",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal vs Real Madrid",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal vs Real Madrid",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal vs Real Madrid",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://e880ab7163b092526a6c85c578d04a5a66658b9e",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal vs Real Madrid",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://0841f581fedc91402372e3c9bd6479be38b82342",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal vs Real Madrid",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65",
-          "referer": "",
-          "userAgent": ""
-        },
-        {
-          "name": "Arsenal vs Real Madrid",
-          "info": "",
-          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://6ea6b7a3f7d55b68bc7249e06a9d1094eafaa9a5",
           "referer": "",
           "userAgent": ""
         }
