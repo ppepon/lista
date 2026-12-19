@@ -12,26 +12,26 @@
       "info": "",
       "stations": [
         {
-          "name": "Real Ávila - Real Madrid",
+          "name": "CA Osasuna - Villarreal CF",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9",
+          "url": "acestream://42c89fd560083de889fa3569f19a3cbd67abbf55",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Real Ávila - Real Madrid",
+          "name": "Osasuna",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7",
+          "url": "acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d",
           "referer": "",
           "userAgent": ""
         },
         {
-          "name": "Real Ávila - Real Madrid",
+          "name": "Osasuna",
           "info": "",
           "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
-          "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+          "url": "acestream://2e487067be226a8e299c16882fd95fdc49b963b8",
           "referer": "",
           "userAgent": ""
         }
