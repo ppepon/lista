@@ -18,6 +18,14 @@
           "url": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
           "referer": "",
           "userAgent": ""
+        },
+        {
+          "name": "Athletic Club - Real Betis",
+          "info": "21:00",
+          "image": "https://i.postimg.cc/wv6pvckC/La-Liga2-new.png",
+          "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+          "referer": "",
+          "userAgent": ""
         }
       ]
     },
